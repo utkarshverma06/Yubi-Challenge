@@ -2,8 +2,8 @@
 
 **Candidate Name:** Utkarsh Verma  
 **Institution & Roll Identifier:** VIT-AP University | 23BCE9020  
-**GitHub Repository Link:** [Add public repository URL]  
-**Target Commit Hash:** [Add frozen 7–40 character commit SHA]
+**GitHub Repository Link:** https://github.com/utkarshverma06/Yubi-Challenge
+**Target Commit Hash:** dd68f0c
 
 ## 1. Problem Definition
 The system must continuously manage 50 distinct client accounts over a simulated
