@@ -2,7 +2,7 @@
 
 **Candidate Name:** Utkarsh Verma  
 **Institution & Roll Identifier:** VIT-AP University | 23BCE9020  
-**GitHub Repository Link:** https://github.com/utkarshverma06/Yubi-Challenge
+**GitHub Repository Link:** https://github.com/utkarshverma06/Yubi-Challenge 
 **Target Commit Hash:** dd68f0c
 
 ## 1. Problem Definition
